@@ -1,0 +1,162 @@
+﻿ID,Area,Scenario,Expected,Status,Reference
+API-01,API,Catalog contains six products,See executable assertion,Passed,tests/api.test.js
+API-02,API,Anonymous account is empty,See executable assertion,Passed,tests/api.test.js
+API-03,API,Anonymous access denied on checkout,See executable assertion,Passed,tests/api.test.js
+API-04,API,Anonymous access denied on favorite,See executable assertion,Passed,tests/api.test.js
+API-05,API,Anonymous access denied on admin,See executable assertion,Passed,tests/api.test.js
+API-06,API,Anonymous access denied on cart,See executable assertion,Passed,tests/api.test.js
+API-07,API,Anonymous access denied on orders,See executable assertion,Passed,tests/api.test.js
+API-08,API,Anonymous access denied on stock,See executable assertion,Passed,tests/api.test.js
+API-09,API,Anonymous access denied on cancel,See executable assertion,Passed,tests/api.test.js
+API-10,API,Anonymous access denied on return,See executable assertion,Passed,tests/api.test.js
+API-11,API,Anonymous access denied on coupon,See executable assertion,Passed,tests/api.test.js
+API-12,API,Invalid email,See executable assertion,Passed,tests/api.test.js
+API-13,API,Short password,See executable assertion,Passed,tests/api.test.js
+API-14,API,Duplicate email is case insensitive,See executable assertion,Passed,tests/api.test.js
+API-15,API,Register new customer,See executable assertion,Passed,tests/api.test.js
+API-16,API,Wrong password,See executable assertion,Passed,tests/api.test.js
+API-17,API,Password recovery and single-use token,See executable assertion,Passed,tests/api.test.js
+API-18,API,Login sets session,See executable assertion,Passed,tests/api.test.js
+API-19,API,Customer cannot edit stock,See executable assertion,Passed,tests/api.test.js
+API-20,API,Customer cannot view admin orders,See executable assertion,Passed,tests/api.test.js
+API-21,API,Checkout rejects empty cart,See executable assertion,Passed,tests/api.test.js
+API-22,API,Coupon requires items,See executable assertion,Passed,tests/api.test.js
+API-23,API,Favorite added,See executable assertion,Passed,tests/api.test.js
+API-24,API,Favorite removed,See executable assertion,Passed,tests/api.test.js
+API-25,API,Reject quantity -1,See executable assertion,Passed,tests/api.test.js
+API-26,API,Reject quantity 1.2,See executable assertion,Passed,tests/api.test.js
+API-27,API,Reject quantity 100,See executable assertion,Passed,tests/api.test.js
+API-28,API,"Reject quantity ""1""",See executable assertion,Passed,tests/api.test.js
+API-29,API,Reject quantity null,See executable assertion,Passed,tests/api.test.js
+API-30,API,Unknown item,See executable assertion,Passed,tests/api.test.js
+API-31,API,Out of stock,See executable assertion,Passed,tests/api.test.js
+API-32,API,Stock limit,See executable assertion,Passed,tests/api.test.js
+API-33,API,Subtotal in cents,See executable assertion,Passed,tests/api.test.js
+API-34,API,Shipping below threshold,See executable assertion,Passed,tests/api.test.js
+API-35,API,Tax calculation,See executable assertion,Passed,tests/api.test.js
+API-36,API,Free shipping at threshold,See executable assertion,Passed,tests/api.test.js
+API-37,API,Reject OLD10,See executable assertion,Passed,tests/api.test.js
+API-38,API,Reject INVALID,See executable assertion,Passed,tests/api.test.js
+API-39,API,Discount reduces taxable amount,See executable assertion,Passed,tests/api.test.js
+API-40,API,Shipping recalculated after discount,See executable assertion,Passed,tests/api.test.js
+API-41,API,Discount cannot stack,See executable assertion,Passed,tests/api.test.js
+API-42,API,Removing a product recalculates total,See executable assertion,Passed,tests/api.test.js
+API-43,API,Missing address,See executable assertion,Passed,tests/api.test.js
+API-44,API,Missing idempotency key,See executable assertion,Passed,tests/api.test.js
+API-45,API,Invalid payment type,See executable assertion,Passed,tests/api.test.js
+API-46,API,Decline preserves stock and cart,See executable assertion,Passed,tests/api.test.js
+API-47,API,Concurrent retries create one order,See executable assertion,Passed,tests/api.test.js
+API-48,API,Inventory decremented once,See executable assertion,Passed,tests/api.test.js
+API-49,API,Cart cleared after payment,See executable assertion,Passed,tests/api.test.js
+API-50,API,Conflicting retry,See executable assertion,Passed,tests/api.test.js
+API-51,API,Order ownership enforced,See executable assertion,Passed,tests/api.test.js
+API-52,API,Cancellation restores stock,See executable assertion,Passed,tests/api.test.js
+API-53,API,Cannot reverse twice,See executable assertion,Passed,tests/api.test.js
+API-54,API,Return restores stock,See executable assertion,Passed,tests/api.test.js
+API-55,API,Admin inventory adjustment and stale cart,See executable assertion,Passed,tests/api.test.js
+API-56,API,Logout invalidates session,See executable assertion,Passed,tests/api.test.js
+UI-01,Browser,Browse six products,See executable assertion,Passed,cypress/e2e/smoke.cy.js
+UI-02,Browser,Customer login and logout,See executable assertion,Passed,cypress/e2e/smoke.cy.js
+UI-03,Browser,Buy and cancel,See executable assertion,Passed,cypress/e2e/smoke.cy.js
+UI-04,Browser,Search Aura,See executable assertion,Passed,cypress/e2e/regression.cy.js
+UI-05,Browser,Unknown search,See executable assertion,Passed,cypress/e2e/regression.cy.js
+UI-06,Browser,Uppercase search,See executable assertion,Passed,cypress/e2e/regression.cy.js
+UI-07,Browser,Filter audio,See executable assertion,Passed,cypress/e2e/regression.cy.js
+UI-08,Browser,Sort ascending,See executable assertion,Passed,cypress/e2e/regression.cy.js
+UI-09,Browser,Sold out button,See executable assertion,Passed,cypress/e2e/regression.cy.js
+UI-10,Browser,Discounted total,See executable assertion,Passed,cypress/e2e/regression.cy.js
+UI-11,Browser,Remove item,See executable assertion,Passed,cypress/e2e/regression.cy.js
+UI-12,Browser,Rejected payment,See executable assertion,Passed,cypress/e2e/regression.cy.js
+UI-13,Browser,Return order,See executable assertion,Passed,cypress/e2e/regression.cy.js
+UI-14,Browser,Simulate server error,See executable assertion,Passed,cypress/e2e/regression.cy.js
+UI-15,Browser,Toggle favorite,See executable assertion,Passed,cypress/e2e/regression.cy.js
+CY-01,Cypress API,Health OK,See executable assertion,Passed,cypress/e2e/api.cy.js
+CY-02,Cypress API,Anonymous cart rejected,See executable assertion,Passed,cypress/e2e/api.cy.js
+A11Y-01,Accessibility,WCAG 2.1 AA catalog,No violations in axe run,Passed,cypress/e2e/accessibility.cy.js
+A11Y-02,Accessibility,WCAG 2.1 AA login form,No violations in axe run,Passed,cypress/e2e/accessibility.cy.js
+A11Y-03,Accessibility,Promo button name and contrast,Visible named nontransparent CTA,Passed,cypress/e2e/accessibility.cy.js
+SEC-01,Security,Health payload,Only ok true is exposed,Passed,cypress/e2e/security.cy.js
+SEC-02,Security,Anonymous admin,401 LOGIN_REQUIRED,Passed,cypress/e2e/security.cy.js
+SEC-03,Security,JSON content type,Content-Type is application/json,Passed,cypress/e2e/security.cy.js
+SEC-04,Security,Malformed JSON,400 INVALID_JSON,Passed,cypress/e2e/security.cy.js
+SEC-05,Security,Oversized payload,413 TOO_LARGE,Passed,cypress/e2e/security.cy.js
+SEC-06,Security,Recovery token not exposed,No demoToken in API response,Passed,cypress/e2e/security.cy.js
+SEC-07,Security,Unknown authenticated route,404 UNKNOWN_ROUTE,Passed,cypress/e2e/security.cy.js
+SEC-08,Security,CSP frame blocking,frame-ancestors none,Passed,cypress/e2e/security.cy.js
+MAN-001,Catalog,Aura Pro / Search exact name,One matching product,Planned,Manual
+MAN-002,Catalog,Aura Pro / Filter Audio,Product is visible,Planned,Manual
+MAN-003,Catalog,Aura Pro / Sort highest first,Correct position by price,Planned,Manual
+MAN-004,Catalog,Aura Pro / Reload catalog,RD$ 3200.00,Planned,Manual
+MAN-005,Catalog,Aura Pro / Favorite and reload,Saved under Favorites,Planned,Manual
+MAN-006,Catalog,Aura Pro / Toggle favorite twice,Original favorite state restored,Planned,Manual
+MAN-007,Catalog,Pulse Mini / Search exact name,One matching product,Planned,Manual
+MAN-008,Catalog,Pulse Mini / Filter Audio,Product is visible,Planned,Manual
+MAN-009,Catalog,Pulse Mini / Sort highest first,Correct position by price,Planned,Manual
+MAN-010,Catalog,Pulse Mini / Reload catalog,RD$ 1800.00,Planned,Manual
+MAN-011,Catalog,Pulse Mini / Favorite and reload,Saved under Favorites,Planned,Manual
+MAN-012,Catalog,Pulse Mini / Toggle favorite twice,Original favorite state restored,Planned,Manual
+MAN-013,Catalog,Orbit S / Search exact name,One matching product,Planned,Manual
+MAN-014,Catalog,Orbit S / Filter Relojes,Product is visible,Planned,Manual
+MAN-015,Catalog,Orbit S / Sort highest first,Correct position by price,Planned,Manual
+MAN-016,Catalog,Orbit S / Reload catalog,RD$ 4500.00,Planned,Manual
+MAN-017,Catalog,Orbit S / Favorite and reload,Saved under Favorites,Planned,Manual
+MAN-018,Catalog,Orbit S / Toggle favorite twice,Original favorite state restored,Planned,Manual
+MAN-019,Catalog,Frame 35 / Search exact name,One matching product,Planned,Manual
+MAN-020,Catalog,Frame 35 / Filter Cámaras,Product is visible,Planned,Manual
+MAN-021,Catalog,Frame 35 / Sort highest first,Correct position by price,Planned,Manual
+MAN-022,Catalog,Frame 35 / Reload catalog,RD$ 6500.00,Planned,Manual
+MAN-023,Catalog,Frame 35 / Favorite and reload,Saved under Favorites,Planned,Manual
+MAN-024,Catalog,Frame 35 / Toggle favorite twice,Original favorite state restored,Planned,Manual
+MAN-025,Catalog,Echo Studio / Search exact name,One matching product,Planned,Manual
+MAN-026,Catalog,Echo Studio / Filter Audio,Product is visible,Planned,Manual
+MAN-027,Catalog,Echo Studio / Sort highest first,Correct position by price,Planned,Manual
+MAN-028,Catalog,Echo Studio / Reload catalog,RD$ 3500.00,Planned,Manual
+MAN-029,Catalog,Echo Studio / Favorite and reload,Saved under Favorites,Planned,Manual
+MAN-030,Catalog,Echo Studio / Toggle favorite twice,Original favorite state restored,Planned,Manual
+MAN-031,Catalog,Tempo Air / Search exact name,One matching product,Planned,Manual
+MAN-032,Catalog,Tempo Air / Filter Relojes,Product is visible,Planned,Manual
+MAN-033,Catalog,Tempo Air / Sort highest first,Correct position by price,Planned,Manual
+MAN-034,Catalog,Tempo Air / Reload catalog,RD$ 2700.00,Planned,Manual
+MAN-035,Catalog,Tempo Air / Favorite and reload,Saved under Favorites,Planned,Manual
+MAN-036,Catalog,Tempo Air / Toggle favorite twice,Original favorite state restored,Planned,Manual
+MAN-037,Pricing,Fresh basket: 1 x Aura Pro / no coupon,Total RD$ 3976.00,Planned,Manual
+MAN-038,Pricing,Fresh basket: 1 x Aura Pro / SAVE10,Total RD$ 3598.40,Planned,Manual
+MAN-039,Pricing,Fresh basket: 2 x Aura Pro / no coupon,Total RD$ 7552.00,Planned,Manual
+MAN-040,Pricing,Fresh basket: 2 x Aura Pro / SAVE10,Total RD$ 6796.80,Planned,Manual
+MAN-041,Pricing,Fresh basket: 3 x Aura Pro / no coupon,Total RD$ 11328.00,Planned,Manual
+MAN-042,Pricing,Fresh basket: 3 x Aura Pro / SAVE10,Total RD$ 10195.20,Planned,Manual
+MAN-043,Pricing,Fresh basket: 4 x Aura Pro / no coupon,Total RD$ 15104.00,Planned,Manual
+MAN-044,Pricing,Fresh basket: 4 x Aura Pro / SAVE10,Total RD$ 13593.60,Planned,Manual
+MAN-045,Pricing,Fresh basket: 1 x Pulse Mini / no coupon,Total RD$ 2324.00,Planned,Manual
+MAN-046,Pricing,Fresh basket: 1 x Pulse Mini / SAVE10,Total RD$ 2111.60,Planned,Manual
+MAN-047,Pricing,Fresh basket: 2 x Pulse Mini / no coupon,Total RD$ 4448.00,Planned,Manual
+MAN-048,Pricing,Fresh basket: 2 x Pulse Mini / SAVE10,Total RD$ 4023.20,Planned,Manual
+MAN-049,Pricing,Fresh basket: 3 x Pulse Mini / no coupon,Total RD$ 6372.00,Planned,Manual
+MAN-050,Pricing,Fresh basket: 3 x Pulse Mini / SAVE10,Total RD$ 5934.80,Planned,Manual
+MAN-051,Pricing,Fresh basket: 4 x Pulse Mini / no coupon,Total RD$ 8496.00,Planned,Manual
+MAN-052,Pricing,Fresh basket: 4 x Pulse Mini / SAVE10,Total RD$ 7646.40,Planned,Manual
+MAN-053,Pricing,Fresh basket: 1 x Orbit S / no coupon,Total RD$ 5510.00,Planned,Manual
+MAN-054,Pricing,Fresh basket: 1 x Orbit S / SAVE10,Total RD$ 4979.00,Planned,Manual
+MAN-055,Pricing,Fresh basket: 2 x Orbit S / no coupon,Total RD$ 10620.00,Planned,Manual
+MAN-056,Pricing,Fresh basket: 2 x Orbit S / SAVE10,Total RD$ 9558.00,Planned,Manual
+MAN-057,Pricing,Fresh basket: 3 x Orbit S / no coupon,Total RD$ 15930.00,Planned,Manual
+MAN-058,Pricing,Fresh basket: 3 x Orbit S / SAVE10,Total RD$ 14337.00,Planned,Manual
+MAN-059,Pricing,Fresh basket: 4 x Orbit S / no coupon,Total RD$ 21240.00,Planned,Manual
+MAN-060,Pricing,Fresh basket: 4 x Orbit S / SAVE10,Total RD$ 19116.00,Planned,Manual
+MAN-061,Pricing,Fresh basket: 1 x Frame 35 / no coupon,Total RD$ 7670.00,Planned,Manual
+MAN-062,Pricing,Fresh basket: 1 x Frame 35 / SAVE10,Total RD$ 6903.00,Planned,Manual
+MAN-063,Pricing,Fresh basket: 2 x Frame 35 / no coupon,Total RD$ 15340.00,Planned,Manual
+MAN-064,Pricing,Fresh basket: 2 x Frame 35 / SAVE10,Total RD$ 13806.00,Planned,Manual
+MAN-065,Pricing,Fresh basket: 3 x Frame 35 / no coupon,Total RD$ 23010.00,Planned,Manual
+MAN-066,Pricing,Fresh basket: 3 x Frame 35 / SAVE10,Total RD$ 20709.00,Planned,Manual
+MAN-067,Pricing,Fresh basket: 4 x Frame 35 / no coupon,Total RD$ 30680.00,Planned,Manual
+MAN-068,Pricing,Fresh basket: 4 x Frame 35 / SAVE10,Total RD$ 27612.00,Planned,Manual
+MAN-069,Pricing,Fresh basket: 1 x Tempo Air / no coupon,Total RD$ 3386.00,Planned,Manual
+MAN-070,Pricing,Fresh basket: 1 x Tempo Air / SAVE10,Total RD$ 3067.40,Planned,Manual
+MAN-071,Pricing,Fresh basket: 2 x Tempo Air / no coupon,Total RD$ 6372.00,Planned,Manual
+MAN-072,Pricing,Fresh basket: 2 x Tempo Air / SAVE10,Total RD$ 5934.80,Planned,Manual
+MAN-073,Pricing,Fresh basket: 3 x Tempo Air / no coupon,Total RD$ 9558.00,Planned,Manual
+MAN-074,Pricing,Fresh basket: 3 x Tempo Air / SAVE10,Total RD$ 8602.20,Planned,Manual
+MAN-075,Pricing,Fresh basket: 4 x Tempo Air / no coupon,Total RD$ 12744.00,Planned,Manual
+MAN-076,Pricing,Fresh basket: 4 x Tempo Air / SAVE10,Total RD$ 11469.60,Planned,Manual
+MAN-077,Persistence,Restart server after placing an order and sign back in,Order history retains the order,Planned,Manual

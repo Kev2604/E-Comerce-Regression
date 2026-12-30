@@ -1,0 +1,35 @@
+name: ShopQA
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [electron, chrome, firefox]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npx cypress install
+      - run: npm run lint
+      - run: npm test
+      - run: docker compose up --build --wait
+      - run: npm run smoke -- --browser ${{ matrix.browser }}
+      - run: npm run regression -- --browser ${{ matrix.browser }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: shopqa-${{ matrix.browser }}
+          path: |
+            reports/browser
+            cypress/screenshots
+            cypress/videos
+      - if: always()
+        run: docker compose down -v

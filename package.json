@@ -1,0 +1,33 @@
+{
+  "name": "shopqa-regression",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/api.test.js",
+    "cy:open": "cypress open",
+    "regression": "cypress run",
+    "smoke": "cypress run --spec cypress/e2e/smoke.cy.js",
+    "functional": "cypress run --spec cypress/e2e/{smoke,regression,api}.cy.js",
+    "accessibility": "cypress run --spec cypress/e2e/accessibility.cy.js",
+    "security": "cypress run --spec cypress/e2e/security.cy.js",
+    "test:all": "npm test && npm run regression",
+    "lint": "eslint server.js public/app.js tests cypress",
+    "format": "prettier --write server.js public tests cypress *.js *.json"
+  },
+  "dependencies": {
+    "pg": "^8.13.0"
+  },
+  "devDependencies": {
+    "@faker-js/faker": "^9.9.0",
+    "axe-core": "^4.14.1",
+    "cypress": "^15.0.0",
+    "cypress-axe": "^1.7.0",
+    "cypress-mochawesome-reporter": "^4.0.0",
+    "eslint": "^9.30.0",
+    "prettier": "^3.5.0"
+  }
+}

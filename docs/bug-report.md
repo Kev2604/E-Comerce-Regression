@@ -1,0 +1,11 @@
+# Defect record
+- **ID:** SEC-06
+- **Case / commit:** Account recovery token exposure / workspace change 2026-12-30
+- **Severity / priority:** High / P1
+- **Customer impact:** Anyone knowing a user's email can obtain the reset token and change the account password, including for the admin account.
+- **Environment:** Windows, Node.js 24.11.0, ShopQA at 127.0.0.1:4175, SQLite, Electron and Chrome
+- **Reproduction:** POST `/api/recover` with `{"email":"admin@shop.test"}`. The response includes `demoToken`. POST `/api/reset` with that token and a new password. Login succeeds.
+- **Expected:** The API must not return a recovery token. Return a neutral success response and deliver the token only through an authorized external channel.
+- **Actual:** `/api/recover` returns `demoToken`; `/api/reset` accepts it and resets the password.
+- **Evidence:** Cypress `SEC-06` failure, screenshot and HTML report in `reports/browser/`.
+- **Owner / status / retest date:** Engineering / Closed after retest / 2026-12-30

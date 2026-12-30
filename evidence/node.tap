@@ -1,0 +1,347 @@
+TAP version 13
+# ShopQA ready on port 0
+# Subtest: API-01 Catalog contains six products
+ok 1 - API-01 Catalog contains six products
+  ---
+  duration_ms: 44.542421
+  type: 'test'
+  ...
+# Subtest: API-02 Anonymous account is empty
+ok 2 - API-02 Anonymous account is empty
+  ---
+  duration_ms: 6.744652
+  type: 'test'
+  ...
+# Subtest: API-03 Anonymous access denied on checkout
+ok 3 - API-03 Anonymous access denied on checkout
+  ---
+  duration_ms: 7.531846
+  type: 'test'
+  ...
+# Subtest: API-04 Anonymous access denied on favorite
+ok 4 - API-04 Anonymous access denied on favorite
+  ---
+  duration_ms: 6.28148
+  type: 'test'
+  ...
+# Subtest: API-05 Anonymous access denied on admin
+ok 5 - API-05 Anonymous access denied on admin
+  ---
+  duration_ms: 4.034513
+  type: 'test'
+  ...
+# Subtest: API-06 Anonymous access denied on cart
+ok 6 - API-06 Anonymous access denied on cart
+  ---
+  duration_ms: 2.283377
+  type: 'test'
+  ...
+# Subtest: API-07 Anonymous access denied on orders
+ok 7 - API-07 Anonymous access denied on orders
+  ---
+  duration_ms: 2.378379
+  type: 'test'
+  ...
+# Subtest: API-08 Anonymous access denied on stock
+ok 8 - API-08 Anonymous access denied on stock
+  ---
+  duration_ms: 1.78747
+  type: 'test'
+  ...
+# Subtest: API-09 Anonymous access denied on cancel
+ok 9 - API-09 Anonymous access denied on cancel
+  ---
+  duration_ms: 2.782918
+  type: 'test'
+  ...
+# Subtest: API-10 Anonymous access denied on return
+ok 10 - API-10 Anonymous access denied on return
+  ---
+  duration_ms: 3.283817
+  type: 'test'
+  ...
+# Subtest: API-11 Anonymous access denied on coupon
+ok 11 - API-11 Anonymous access denied on coupon
+  ---
+  duration_ms: 2.3645
+  type: 'test'
+  ...
+# Subtest: API-12 Invalid email
+ok 12 - API-12 Invalid email
+  ---
+  duration_ms: 2.169094
+  type: 'test'
+  ...
+# Subtest: API-13 Short password
+ok 13 - API-13 Short password
+  ---
+  duration_ms: 2.101433
+  type: 'test'
+  ...
+# Subtest: API-14 Duplicate email is case insensitive
+ok 14 - API-14 Duplicate email is case insensitive
+  ---
+  duration_ms: 2.13935
+  type: 'test'
+  ...
+# Subtest: API-15 Register new customer
+ok 15 - API-15 Register new customer
+  ---
+  duration_ms: 99.200496
+  type: 'test'
+  ...
+# Subtest: API-16 Wrong password
+ok 16 - API-16 Wrong password
+  ---
+  duration_ms: 39.912933
+  type: 'test'
+  ...
+# Subtest: API-17 Password recovery and single-use token
+ok 17 - API-17 Password recovery and single-use token
+  ---
+  duration_ms: 90.574974
+  type: 'test'
+  ...
+# Subtest: API-18 Login sets session
+ok 18 - API-18 Login sets session
+  ---
+  duration_ms: 49.701525
+  type: 'test'
+  ...
+# Subtest: API-19 Customer cannot edit stock
+ok 19 - API-19 Customer cannot edit stock
+  ---
+  duration_ms: 2.772182
+  type: 'test'
+  ...
+# Subtest: API-20 Customer cannot view admin orders
+ok 20 - API-20 Customer cannot view admin orders
+  ---
+  duration_ms: 3.019124
+  type: 'test'
+  ...
+# Subtest: API-21 Checkout rejects empty cart
+ok 21 - API-21 Checkout rejects empty cart
+  ---
+  duration_ms: 2.411239
+  type: 'test'
+  ...
+# Subtest: API-22 Coupon requires items
+ok 22 - API-22 Coupon requires items
+  ---
+  duration_ms: 2.302005
+  type: 'test'
+  ...
+# Subtest: API-23 Favorite added
+ok 23 - API-23 Favorite added
+  ---
+  duration_ms: 5.054978
+  type: 'test'
+  ...
+# Subtest: API-24 Favorite removed
+ok 24 - API-24 Favorite removed
+  ---
+  duration_ms: 7.180648
+  type: 'test'
+  ...
+# Subtest: API-25 Reject quantity -1
+ok 25 - API-25 Reject quantity -1
+  ---
+  duration_ms: 2.985864
+  type: 'test'
+  ...
+# Subtest: API-26 Reject quantity 1.2
+ok 26 - API-26 Reject quantity 1.2
+  ---
+  duration_ms: 1.41506
+  type: 'test'
+  ...
+# Subtest: API-27 Reject quantity 100
+ok 27 - API-27 Reject quantity 100
+  ---
+  duration_ms: 1.147287
+  type: 'test'
+  ...
+# Subtest: API-28 Reject quantity "1"
+ok 28 - API-28 Reject quantity "1"
+  ---
+  duration_ms: 1.176491
+  type: 'test'
+  ...
+# Subtest: API-29 Reject quantity null
+ok 29 - API-29 Reject quantity null
+  ---
+  duration_ms: 2.17913
+  type: 'test'
+  ...
+# Subtest: API-30 Unknown item
+ok 30 - API-30 Unknown item
+  ---
+  duration_ms: 1.493798
+  type: 'test'
+  ...
+# Subtest: API-31 Out of stock
+ok 31 - API-31 Out of stock
+  ---
+  duration_ms: 1.352465
+  type: 'test'
+  ...
+# Subtest: API-32 Stock limit
+ok 32 - API-32 Stock limit
+  ---
+  duration_ms: 1.35505
+  type: 'test'
+  ...
+# Subtest: API-33 Subtotal in cents
+ok 33 - API-33 Subtotal in cents
+  ---
+  duration_ms: 3.616804
+  type: 'test'
+  ...
+# Subtest: API-34 Shipping below threshold
+ok 34 - API-34 Shipping below threshold
+  ---
+  duration_ms: 2.839364
+  type: 'test'
+  ...
+# Subtest: API-35 Tax calculation
+ok 35 - API-35 Tax calculation
+  ---
+  duration_ms: 2.958903
+  type: 'test'
+  ...
+# Subtest: API-36 Free shipping at threshold
+ok 36 - API-36 Free shipping at threshold
+  ---
+  duration_ms: 6.31499
+  type: 'test'
+  ...
+# Subtest: API-37 Reject OLD10
+ok 37 - API-37 Reject OLD10
+  ---
+  duration_ms: 3.169886
+  type: 'test'
+  ...
+# Subtest: API-38 Reject INVALID
+ok 38 - API-38 Reject INVALID
+  ---
+  duration_ms: 3.070872
+  type: 'test'
+  ...
+# Subtest: API-39 Discount reduces taxable amount
+ok 39 - API-39 Discount reduces taxable amount
+  ---
+  duration_ms: 4.43795
+  type: 'test'
+  ...
+# Subtest: API-40 Shipping recalculated after discount
+ok 40 - API-40 Shipping recalculated after discount
+  ---
+  duration_ms: 2.371369
+  type: 'test'
+  ...
+# Subtest: API-41 Discount cannot stack
+ok 41 - API-41 Discount cannot stack
+  ---
+  duration_ms: 4.41174
+  type: 'test'
+  ...
+# Subtest: API-42 Removing a product recalculates total
+ok 42 - API-42 Removing a product recalculates total
+  ---
+  duration_ms: 6.046901
+  type: 'test'
+  ...
+# Subtest: API-43 Missing address
+ok 43 - API-43 Missing address
+  ---
+  duration_ms: 3.250162
+  type: 'test'
+  ...
+# Subtest: API-44 Missing idempotency key
+ok 44 - API-44 Missing idempotency key
+  ---
+  duration_ms: 4.819104
+  type: 'test'
+  ...
+# Subtest: API-45 Invalid payment type
+ok 45 - API-45 Invalid payment type
+  ---
+  duration_ms: 1.704355
+  type: 'test'
+  ...
+# Subtest: API-46 Decline preserves stock and cart
+ok 46 - API-46 Decline preserves stock and cart
+  ---
+  duration_ms: 12.599413
+  type: 'test'
+  ...
+# Subtest: API-47 Concurrent retries create one order
+ok 47 - API-47 Concurrent retries create one order
+  ---
+  duration_ms: 9.834211
+  type: 'test'
+  ...
+# Subtest: API-48 Inventory decremented once
+ok 48 - API-48 Inventory decremented once
+  ---
+  duration_ms: 2.778472
+  type: 'test'
+  ...
+# Subtest: API-49 Cart cleared after payment
+ok 49 - API-49 Cart cleared after payment
+  ---
+  duration_ms: 4.142514
+  type: 'test'
+  ...
+# Subtest: API-50 Conflicting retry
+ok 50 - API-50 Conflicting retry
+  ---
+  duration_ms: 2.156475
+  type: 'test'
+  ...
+# Subtest: API-51 Order ownership enforced
+ok 51 - API-51 Order ownership enforced
+  ---
+  duration_ms: 43.929018
+  type: 'test'
+  ...
+# Subtest: API-52 Cancellation restores stock
+ok 52 - API-52 Cancellation restores stock
+  ---
+  duration_ms: 2.984662
+  type: 'test'
+  ...
+# Subtest: API-53 Cannot reverse twice
+ok 53 - API-53 Cannot reverse twice
+  ---
+  duration_ms: 1.370473
+  type: 'test'
+  ...
+# Subtest: API-54 Return restores stock
+ok 54 - API-54 Return restores stock
+  ---
+  duration_ms: 4.457249
+  type: 'test'
+  ...
+# Subtest: API-55 Admin inventory adjustment and stale cart
+ok 55 - API-55 Admin inventory adjustment and stale cart
+  ---
+  duration_ms: 53.310938
+  type: 'test'
+  ...
+# Subtest: API-56 Logout invalidates session
+ok 56 - API-56 Logout invalidates session
+  ---
+  duration_ms: 3.408329
+  type: 'test'
+  ...
+1..56
+# tests 56
+# suites 0
+# pass 56
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 818.008829

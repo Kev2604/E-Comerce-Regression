@@ -1,0 +1,10 @@
+node_modules/
+.vs/
+*.db*
+*.user
+.env
+obj/
+bin/
+reports/browser/
+cypress/screenshots/
+cypress/videos/
